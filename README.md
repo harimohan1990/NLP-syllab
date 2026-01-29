@@ -121,7 +121,555 @@ IF word = "happy" → sentiment = positive
 * Requires large labeled datasets
 * Limited semantic understanding
 
+
+Below is a **clear, structured explanation of Module 2: Text Processing & Linguistic Basics**, written for **beginners + interview/exam readiness**, with **simple examples**.
+
 ---
+
+# 📘 Module 2: Text Processing & Linguistic Basics (NLP)
+
+This module focuses on **cleaning, structuring, and understanding text** before applying ML or deep learning models.
+
+---
+
+## 1️⃣ Text Normalization
+
+**Text normalization** means converting text into a **standard, consistent format**.
+
+### Common steps:
+
+* Lowercasing
+* Removing punctuation
+* Removing extra spaces
+* Expanding contractions
+* Removing special characters
+
+### Example:
+
+**Before:**
+
+> "Hello!!! I’m Learning NLP 😊"
+
+**After:**
+
+> "hello i am learning nlp"
+
+📌 Why important?
+✔ Reduces noise
+✔ Improves model accuracy
+
+---
+
+## 2️⃣ Tokenization (Word, Sentence, Subword)
+
+**Tokenization** is the process of **breaking text into smaller units (tokens)**.
+
+### 🔹 Word Tokenization
+
+Splits text into words.
+
+> "I love NLP" → `["I", "love", "NLP"]`
+
+---
+
+### 🔹 Sentence Tokenization
+
+Splits text into sentences.
+
+> "NLP is great. It is powerful."
+> → `["NLP is great.", "It is powerful."]`
+
+---
+
+### 🔹 Subword Tokenization
+
+Splits words into meaningful sub-parts (used in transformers).
+
+> "unhappiness" → `["un", "happi", "ness"]`
+
+📌 Used in: **BERT, GPT, Transformer models**
+
+---
+
+## 3️⃣ Stopword Removal
+
+**Stopwords** are common words that carry little meaning.
+
+Examples:
+
+> is, the, and, in, of, to
+
+### Example:
+
+**Before:**
+
+> "This is a very good product"
+
+**After:**
+
+> "good product"
+
+📌 Why remove stopwords?
+✔ Reduces dimensionality
+✔ Focuses on meaningful words
+
+⚠️ Not always removed (e.g., sentiment analysis)
+
+---
+
+## 4️⃣ Stemming vs Lemmatization
+
+### 🔹 Stemming
+
+* Cuts words to their root form
+* Fast but less accurate
+
+Example:
+
+> "playing" → "play"
+> "studies" → "studi"
+
+---
+
+### 🔹 Lemmatization
+
+* Converts words to **dictionary form**
+* Uses grammar & context
+
+Example:
+
+> "better" → "good"
+> "playing" → "play"
+
+### 🔁 Comparison:
+
+| Feature  | Stemming  | Lemmatization   |
+| -------- | --------- | --------------- |
+| Speed    | Fast      | Slower          |
+| Accuracy | Low       | High            |
+| Output   | Root form | Meaningful word |
+
+---
+
+## 5️⃣ Part-of-Speech (POS) Tagging
+
+**POS tagging** assigns grammatical labels to words.
+
+### Example:
+
+> "The cat eats fish"
+
+| Word | POS        |
+| ---- | ---------- |
+| The  | Determiner |
+| cat  | Noun       |
+| eats | Verb       |
+| fish | Noun       |
+
+📌 Used in:
+
+* Grammar analysis
+* NER
+* Parsing
+
+---
+
+## 6️⃣ Chunking and Parsing
+
+### 🔹 Chunking
+
+Groups words into **phrases** (noun phrase, verb phrase).
+
+Example:
+
+> "The red car is fast"
+
+Noun Phrase:
+
+> **[The red car]**
+
+---
+
+### 🔹 Parsing
+
+Analyzes **sentence structure (grammar tree)**.
+
+Example:
+
+> Subject → Verb → Object
+
+📌 Used in:
+
+* Syntax analysis
+* Question answering
+* Grammar correction
+
+---
+
+## 7️⃣ Named Entity Recognition (NER)
+
+**NER** identifies and classifies real-world entities.
+
+### Common entity types:
+
+* Person
+* Organization
+* Location
+* Date
+* Money
+
+### Example:
+
+> "Elon Musk founded SpaceX in the USA."
+
+| Entity    | Type         |
+| --------- | ------------ |
+| Elon Musk | Person       |
+| SpaceX    | Organization |
+| USA       | Location     |
+
+📌 Used in:
+
+* Resume screening
+* Search engines
+* Information extraction
+
+---
+
+## 8️⃣ Syntax vs Semantics
+
+### 🔹 Syntax
+
+Concerned with **sentence structure**.
+
+Example:
+
+> "She eats apples" ✔
+> "Eats she apples" ❌
+
+---
+
+### 🔹 Semantics
+
+Concerned with **meaning**.
+
+Example:
+
+> "The bank is near the river"
+> (bank = financial institution or river bank?)
+
+📌 NLP must handle **both syntax and semantics**.
+
+---
+
+## 9️⃣ Regular Expressions (Regex) for NLP
+
+**Regex** is used for **pattern matching in text**.
+
+### Common NLP uses:
+
+* Email extraction
+* Phone number detection
+* URL removal
+* Text cleaning
+
+### Example:
+
+Find emails:
+
+```
+[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
+```
+
+📌 Regex is powerful but rule-based (not ML).
+
+---
+
+## 🎯 Module 2 Summary
+
+* Text must be cleaned before modeling
+* Tokenization breaks text into usable units
+* POS, Chunking & NER add linguistic meaning
+* Syntax = structure, Semantics = meaning
+* Regex helps with fast text pattern matching
+
+Below is a **clear, structured explanation of Module 2: Text Processing & Linguistic Basics**, written for **beginners + interview/exam readiness**, with **simple examples**.
+
+---
+
+# 📘 Module 2: Text Processing & Linguistic Basics (NLP)
+
+This module focuses on **cleaning, structuring, and understanding text** before applying ML or deep learning models.
+
+---
+
+## 1️⃣ Text Normalization
+
+**Text normalization** means converting text into a **standard, consistent format**.
+
+### Common steps:
+
+* Lowercasing
+* Removing punctuation
+* Removing extra spaces
+* Expanding contractions
+* Removing special characters
+
+### Example:
+
+**Before:**
+
+> "Hello!!! I’m Learning NLP 😊"
+
+**After:**
+
+> "hello i am learning nlp"
+
+📌 Why important?
+✔ Reduces noise
+✔ Improves model accuracy
+
+---
+
+## 2️⃣ Tokenization (Word, Sentence, Subword)
+
+**Tokenization** is the process of **breaking text into smaller units (tokens)**.
+
+### 🔹 Word Tokenization
+
+Splits text into words.
+
+> "I love NLP" → `["I", "love", "NLP"]`
+
+---
+
+### 🔹 Sentence Tokenization
+
+Splits text into sentences.
+
+> "NLP is great. It is powerful."
+> → `["NLP is great.", "It is powerful."]`
+
+---
+
+### 🔹 Subword Tokenization
+
+Splits words into meaningful sub-parts (used in transformers).
+
+> "unhappiness" → `["un", "happi", "ness"]`
+
+📌 Used in: **BERT, GPT, Transformer models**
+
+---
+
+<img width="1024" height="1536" alt="ChatGPT Image Jan 29, 2026, 08_10_22 AM" src="https://github.com/user-attachments/assets/e23522e7-460a-411b-8399-cdbcb4907238" />
+
+
+
+## 3️⃣ Stopword Removal
+
+**Stopwords** are common words that carry little meaning.
+
+Examples:
+
+> is, the, and, in, of, to
+
+### Example:
+
+**Before:**
+
+> "This is a very good product"
+
+**After:**
+
+> "good product"
+
+📌 Why remove stopwords?
+✔ Reduces dimensionality
+✔ Focuses on meaningful words
+
+⚠️ Not always removed (e.g., sentiment analysis)
+
+---
+
+## 4️⃣ Stemming vs Lemmatization
+
+### 🔹 Stemming
+
+* Cuts words to their root form
+* Fast but less accurate
+
+Example:
+
+> "playing" → "play"
+> "studies" → "studi"
+
+---
+
+### 🔹 Lemmatization
+
+* Converts words to **dictionary form**
+* Uses grammar & context
+
+Example:
+
+> "better" → "good"
+> "playing" → "play"
+
+### 🔁 Comparison:
+
+| Feature  | Stemming  | Lemmatization   |
+| -------- | --------- | --------------- |
+| Speed    | Fast      | Slower          |
+| Accuracy | Low       | High            |
+| Output   | Root form | Meaningful word |
+
+---
+
+## 5️⃣ Part-of-Speech (POS) Tagging
+
+**POS tagging** assigns grammatical labels to words.
+
+### Example:
+
+> "The cat eats fish"
+
+| Word | POS        |
+| ---- | ---------- |
+| The  | Determiner |
+| cat  | Noun       |
+| eats | Verb       |
+| fish | Noun       |
+
+📌 Used in:
+
+* Grammar analysis
+* NER
+* Parsing
+
+---
+
+## 6️⃣ Chunking and Parsing
+
+### 🔹 Chunking
+
+Groups words into **phrases** (noun phrase, verb phrase).
+
+Example:
+
+> "The red car is fast"
+
+Noun Phrase:
+
+> **[The red car]**
+
+---
+
+### 🔹 Parsing
+
+Analyzes **sentence structure (grammar tree)**.
+
+Example:
+
+> Subject → Verb → Object
+
+📌 Used in:
+
+* Syntax analysis
+* Question answering
+* Grammar correction
+
+---
+
+## 7️⃣ Named Entity Recognition (NER)
+
+**NER** identifies and classifies real-world entities.
+
+### Common entity types:
+
+* Person
+* Organization
+* Location
+* Date
+* Money
+
+### Example:
+
+> "Elon Musk founded SpaceX in the USA."
+
+| Entity    | Type         |
+| --------- | ------------ |
+| Elon Musk | Person       |
+| SpaceX    | Organization |
+| USA       | Location     |
+
+📌 Used in:
+
+* Resume screening
+* Search engines
+* Information extraction
+
+---
+
+## 8️⃣ Syntax vs Semantics
+
+### 🔹 Syntax
+
+Concerned with **sentence structure**.
+
+Example:
+
+> "She eats apples" ✔
+> "Eats she apples" ❌
+
+---
+
+### 🔹 Semantics
+
+Concerned with **meaning**.
+
+Example:
+
+> "The bank is near the river"
+> (bank = financial institution or river bank?)
+
+📌 NLP must handle **both syntax and semantics**.
+
+---
+
+## 9️⃣ Regular Expressions (Regex) for NLP
+
+**Regex** is used for **pattern matching in text**.
+
+### Common NLP uses:
+
+* Email extraction
+* Phone number detection
+* URL removal
+* Text cleaning
+
+### Example:
+
+Find emails:
+
+```
+[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
+```
+
+📌 Regex is powerful but rule-based (not ML).
+
+---
+
+## 🎯 Module 2 Summary
+
+* Text must be cleaned before modeling
+* Tokenization breaks text into usable units
+* POS, Chunking & NER add linguistic meaning
+* Syntax = structure, Semantics = meaning
+* Regex helps with fast text pattern matching
+
+
+
 
 ### 🤖 Phase 3: Machine Learning & Word Embeddings (2010–2017)
 
